@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+
 from app.database import get_db
 from app.models import Conversation, Message, User, utc_now
 from app.routers.auth import get_current_user
